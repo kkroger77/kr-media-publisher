@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KR Media Publisher</title>
+<meta name="description" content="A private tool one creator uses to publish original videos to two YouTube channels.">
+<style>
+:root{--ink:#1c2430;--soft:#586374;--line:#d9dfe6;--bg:#fff;--link:#0b5cad;--panel:#f4f7fa}
+@media(prefers-color-scheme:dark){:root{--ink:#e7ecf2;--soft:#a3afbd;--line:#313b47;--bg:#12171e;--link:#7db8f5;--panel:#1a212a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header,main,footer{max-width:44rem;margin:0 auto;padding:0 1.25rem}
+header{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;align-items:baseline;justify-content:space-between;padding-top:1.5rem;padding-bottom:1rem;border-bottom:1px solid var(--line)}
+header b a{color:var(--ink);text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:.25rem 1.25rem}
+a{color:var(--link);text-underline-offset:.18em}
+a:focus-visible{outline:2px solid var(--link);outline-offset:3px}
+nav a[aria-current]{color:var(--ink);text-decoration:none;font-weight:600}
+h1{font-size:2.1rem;line-height:1.2;margin:2.5rem 0 .75rem;text-wrap:balance}
+h2{font-size:1.25rem;line-height:1.35;margin:2.25rem 0 .5rem}
+p,ul{margin:0 0 1rem}ul{padding-left:1.25rem}li{margin:.35rem 0}
+.date{color:var(--soft)}
+.wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;margin:0 0 1rem}
+th,td{text-align:left;vertical-align:top;padding:.6rem .9rem .6rem 0;border-bottom:1px solid var(--line)}
+code{font:0.9em ui-monospace,Consolas,monospace;background:var(--panel);padding:.1em .3em;border-radius:3px;white-space:nowrap}
+mark{background:#ffe27a;color:#1c2430;padding:.1em .35em}
+footer{margin-top:3rem;padding-top:1rem;padding-bottom:2.5rem;border-top:1px solid var(--line);color:var(--soft);font-size:.94rem}
+</style>
+</head>
+<body>
+<header><b><a href="index.html">KR Media Publisher</a></b><nav aria-label="Main"><a href="index.html" aria-current=page>Home</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav></header>
+<main>
+<h1>KR Media Publisher</h1>
+<p>KR Media Publisher is a private tool that I, an independent creator, use to publish my own original videos to the two YouTube channels I own. It runs on my own computer. It is not offered to the public, has no other users, and has no sign-up or login page.</p>
+<h2>The channels</h2>
+<ul>
+<li><a href="https://www.youtube.com/channel/UCE-mgWLPRaGhGHO0OYdIKnw">Neon Neonate</a>: original songs published as lyric videos.</li>
+<li><a href="https://www.youtube.com/channel/UCl-SOUVBFfJiKSlNB7DbapA">Stick &amp; Soul</a>: short stick-figure animations with reflective, inspirational themes.</li>
+</ul>
+<h2>What it does</h2>
+<p>The tool consists of two upload scripts, one for each channel. Both use YouTube API Services.</p>
+<ul>
+<li>Both scripts upload finished videos with their title, description and tags. Every video is uploaded as private first.</li>
+<li>Both scripts mark uploads with YouTube's altered or synthetic content setting, because the videos include content made with AI tools.</li>
+<li>The Neon Neonate script also sets the thumbnail, adds caption tracks in several languages, posts a comment as the channel owner, and changes a video to public after I approve it.</li>
+<li>Multilingual captions are planned for Stick &amp; Soul.</li>
+</ul>
+<h2>How access works</h2>
+<p>I authorize the tool for my own channels through Google's OAuth 2.0 sign-in. The tool never sees or stores my Google password. The authorization tokens stay on my computer.</p>
+<p>The <a href="privacy.html">Privacy Policy</a> explains what data the tool uses and how access can be revoked. Use of the tool is covered by its <a href="terms.html">Terms of Service</a> and the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.</p>
+<h2>Contact</h2>
+<p><a href="mailto:kkroger77@yahoo.com.tw">kkroger77@yahoo.com.tw</a></p>
+</main>
+<footer>KR Media Publisher uses YouTube API Services. <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a> · <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> · <a href="https://policies.google.com/privacy">Google Privacy Policy</a></footer>
+</body>
+</html>
